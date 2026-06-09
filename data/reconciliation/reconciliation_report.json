@@ -1,0 +1,30 @@
+[
+    {
+        "transaction_id": "V1001",
+        "network": "Visa",
+        "settlement_amount": 490.0,
+        "merchant_amount": 500,
+        "status": "MISMATCH"
+    },
+    {
+        "transaction_id": "V1002",
+        "network": "Visa",
+        "settlement_amount": 735.0,
+        "merchant_amount": 450,
+        "status": "MISMATCH"
+    },
+    {
+        "transaction_id": "MC1001",
+        "network": "Mastercard",
+        "settlement_amount": 982.0,
+        "merchant_amount": 1000,
+        "status": "MISMATCH"
+    },
+    {
+        "transaction_id": "UPI1001",
+        "network": "UPI",
+        "settlement_amount": 248.75,
+        "merchant_amount": 250,
+        "status": "MATCH"
+    }
+]
